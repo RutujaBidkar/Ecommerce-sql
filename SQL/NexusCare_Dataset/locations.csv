@@ -1,0 +1,21 @@
+LocationID,LocationName,LocationType,City
+1,Nashik Clinic 1,Community Centre,Mumbai
+2,Mumbai Hospital 2,Clinic,Amravati
+3,Nashik Prison Health Unit 3,Clinic,Nagpur
+4,Nashik Hospital 4,Hospital,Amravati
+5,Nanded Clinic 5,Hospital,Amravati
+6,Kolhapur Hospital 6,Prison Health Unit,Nanded
+7,Aurangabad Clinic 7,Hospital,Kolhapur
+8,Thane Community Centre 8,Hospital,Mumbai
+9,Thane Clinic 9,Clinic,Kolhapur
+10,Nashik Community Centre 10,Community Centre,Nanded
+11,Aurangabad Clinic 11,Prison Health Unit,Amravati
+12,Nashik Prison Health Unit 12,Clinic,Amravati
+13,Aurangabad Community Centre 13,Hospital,Nashik
+14,Nagpur Hospital 14,Community Centre,Nashik
+15,Mumbai Clinic 15,Prison Health Unit,Aurangabad
+16,Solapur Community Centre 16,Hospital,Thane
+17,Thane Hospital 17,Community Centre,Nashik
+18,Nanded Hospital 18,Hospital,Pune
+19,Solapur Prison Health Unit 19,Community Centre,Amravati
+20,Mumbai Community Centre 20,Clinic,Mumbai
